@@ -1,0 +1,17 @@
+### Technical references
+
+* **"Security analysis of a Connected Glucose Sensor for Diabetes"**   
+  by [Axelle Apvrille](https://github.com/cryptax) and [Travis Goodspeed](https://github.com/travisgoodspeed)  
+  https://fortinetweb.s3.amazonaws.com/fortiguard/research/techreport.pdf ([mirror](https://passthesalt.ubicast.tv/protected/videos/v125f57aae7bfmvm2r6cajw3qr9nws/attachments/pts2020_talk_15_pique_curiosity_not_diabetic_fingers_technical_report.pdf))  
+
+* **"Open Abbott FreeStyle Libre 14 days Reverse"**  
+  https://github.com/captainbeeheart/openfreestyle/blob/master/docs/reverse.md
+
+* **"Libre OOP Investigation"**  
+  by [Uwe Petersen](https://github.com/UPetersen)  
+  https://github.com/UPetersen/LibreMonitor/wiki/Libre-OOP-Investigation
+
+* **"Liberating glucose data from the Freestyle Libre 3"**  
+  by [bsilvereagle](https://frdmtoplay.com/author/bsilvereagle/)  
+  https://frdmtoplay.com/freeing-glucose-data-from-the-freestyle-libre-3/
+
