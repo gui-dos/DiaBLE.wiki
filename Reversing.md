@@ -8,4 +8,7 @@
 
   [Freestyle Libre 3 - Abmaße](https://insulinclub.de/index.php?thread/33557-freestyle-libre-3-abma%C3%9Fe/&postID=657850#post657850)
 
+  ![2276796 X2C2050](https://github.com/user-attachments/assets/a551b367-e3d4-4acb-81de-f96ebc1ec1fc)
+
+
 ## Dexcom G7
