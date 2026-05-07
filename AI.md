@@ -4,7 +4,7 @@ https://claude.ai/share/f65431ff-2023-4c81-88fb-d13ca977e4d5.
 ---
 
 ## "LibreLinkUp API 5.x Investigation"
-https://www.perplexity.ai/computer/a/llu-v5-investigation-report-jgxtdKsOS5.9.aqmVmgzYw?fbclid=IwY2xjawRWpvFleHRuA2FlbQIxMABzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEekNxHZnyCFAo8ncJQ8VZ29bDyfe7pZA7VrTAJBbk_e3wtlhHXaTwVA-Otj6I_aem_T5C-lDh1o2k-2LDz7yz-6Q 
+https://www.perplexity.ai/computer/a/llu-v5-investigation-report-jgxtdKsOS5.9.aqmVmgzYw
 
 ---
 
