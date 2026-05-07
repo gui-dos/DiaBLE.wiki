@@ -1,7 +1,12 @@
 ## "Analyzing React Native Abbott Libre 3 app"  
 https://claude.ai/share/f65431ff-2023-4c81-88fb-d13ca977e4d5.
 
-----
+---
+
+## "LibreLinkUp API 5.x Investigation"
+https://www.perplexity.ai/search/78856fe7-232d-4024-93f9-cc80ab5c29c0 
+
+---
 
 
 ## "Libre 3 SKB reverse-engineering plan"
