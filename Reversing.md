@@ -15,7 +15,3 @@
 
 Libre3SKBCryptoLib.class:  
 ![Liberating glucose data from the Freestyle Libre 3](https://frdmtoplay.com/content/images/2023/06/image-8.png)
-
-
-
-## Dexcom G7
