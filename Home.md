@@ -1,8 +1,10 @@
 ### Technical references
+<!--
 * **LibreCRKit: "Swift package and iOS PoC for Libre 3 NFC/BLE pairing, sensor recovery, and data-plane decoding in iOS apps."**  
    by [@airedev326](https://github.com/airedev326)  
    ([mirror](https://github.com/gui-dos/LibreCRKit))
 
+-->
 * **"Liberating glucose data from the Freestyle Libre 3"**  
   by [bsilvereagle](https://frdmtoplay.com/author/bsilvereagle/)  
   https://frdmtoplay.com/freeing-glucose-data-from-the-freestyle-libre-3/
