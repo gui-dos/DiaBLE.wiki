@@ -4,6 +4,11 @@
    by [@airedev326](https://github.com/airedev326)  
    ([mirror](https://github.com/SemenKeyzer/LibreCRKit))
 
+* **libre3-auth-android-server**:  
+  **"Android shim that exposes Libre 3 native crypto over HTTP for a paired iOS research client on stock iPhone."**    
+  by [@poml88](https://github.com/poml88)  
+  https://github.com/poml88/libre3-auth-android-server
+
 * **"Liberating glucose data from the Freestyle Libre 3"**  
   by [bsilvereagle](https://frdmtoplay.com/author/bsilvereagle/)  
   https://frdmtoplay.com/freeing-glucose-data-from-the-freestyle-libre-3/
