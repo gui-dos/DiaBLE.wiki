@@ -9,6 +9,11 @@
   by [@poml88](https://github.com/poml88)  
   https://github.com/poml88/libre3-auth-android-server
 
+* **"Libre 3 SKB reverse-engineering plan"**  
+  by [@poml88](https://github.com/poml88)  
+  https://github.com/gui-dos/DiaBLE/commit/5c3cec7#commitcomment-184791786  
+  
+
 * **"Liberating glucose data from the Freestyle Libre 3"**  
   by [bsilvereagle](https://frdmtoplay.com/author/bsilvereagle/)  
   https://frdmtoplay.com/freeing-glucose-data-from-the-freestyle-libre-3/
