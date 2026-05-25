@@ -11,7 +11,7 @@
 
 * **"Libre 3 SKB reverse-engineering plan"**  
   by [@poml88](https://github.com/poml88)  
-  https://github.com/gui-dos/DiaBLE/commit/5c3cec72baf4de4f0cb45b79292bbdbc842be409#commitcomment-184791786  
+  https://github.com/gui-dos/DiaBLE/commit/5c3cec72#commitcomment-184791786  
   
 
 * **"Liberating glucose data from the Freestyle Libre 3"**  
